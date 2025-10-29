@@ -6,7 +6,14 @@ public class ProductDataStore : IProductDataStore
 {
     public Product GetProduct(string productIdentifier)
     {
-        // Access database to retrieve account, code removed for brevity 
-        return new Product();
+        // Return a realistic product for testing
+        return new Product
+        {
+            Identifier = productIdentifier,
+            Price = 100m, // Set a default price
+            SupportedIncentives = SupportedIncentiveType.FixedCashAmount | 
+                                  SupportedIncentiveType.FixedRateRebate | 
+                                  SupportedIncentiveType.AmountPerUom // Support all types
+        };
     }
 }
