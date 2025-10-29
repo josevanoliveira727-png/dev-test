@@ -28,6 +28,7 @@ public class RebateDataStore : IRebateDataStore
     public void StoreCalculationResult(Rebate rebate, decimal rebateAmount)
     {
         // Update account in database, code removed for brevity
-        Console.WriteLine($"✅ Stored calculation: Rebate '{rebate.Identifier}' -> Amount: {rebateAmount:C}");
+        
+        Console.WriteLine($"\n Stored calculation: Rebate '{rebate.Identifier}' -> Amount: {rebateAmount:C}");
     }
 }
