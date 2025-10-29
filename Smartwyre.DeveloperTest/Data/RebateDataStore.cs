@@ -13,7 +13,7 @@ public class RebateDataStore : IRebateDataStore
             "FIXED_CASH" => IncentiveType.FixedCashAmount,
             "FIXED_RATE" => IncentiveType.FixedRateRebate,
             "PER_UOM" => IncentiveType.AmountPerUom,
-            _ => IncentiveType.FixedCashAmount // Default
+            _ => throw new ArgumentException($"Invalid rebate identifier: {rebateIdentifier}. Valid options: FIXED_CASH, FIXED_RATE, PER_UOM")
         };
 
         return new Rebate
